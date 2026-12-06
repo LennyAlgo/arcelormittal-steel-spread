@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+pyarrow>=14
+jupyter
+nbformat
+pytest
+
+# Only needed to rebuild the dataset (requires an LSEG Workspace licence):
+# refinitiv-data>=1.6
