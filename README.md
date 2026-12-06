@@ -102,3 +102,7 @@ pytest                                  # engine tests, no data needed
 python build_dataset.py                 # needs an LSEG Workspace session
 jupyter notebook notebooks/steel_spread_strategy.ipynb
 ```
+
+---
+
+**Author:** Lennert Van Steen · [LinkedIn](https://www.linkedin.com/in/lennert-van-steen-468407268)
